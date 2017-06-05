@@ -1,3 +1,4 @@
-Welcome to the SSC wiki!
+`# Welcome to the SSC wiki!`
+</br>
 機材に限らず説明書代わりにしていこうと思います。
 ブログの方と違って無人称でつらつら書いていきます。
